@@ -10,3 +10,5 @@ xcuserdata/
 
 # macOS
 .DS_Store
+
+.open-pet-agent/
